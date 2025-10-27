@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARDENALES</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <h2>LOS CARDENALES DE LARA PAPA</h2>
+    <section id="jugadoresForm">
+    <h3>Jugador <span id="jugadoresForm_lblTipo"></span></h3>
+    <label>Numero del jugador:
+        <input type="number" id="jugadoresForm_inNumero" />
+    </label>
+
+    <label>Numeros de Bateos exitosos:
+        <input type="number" id="jugadoresForm_inBateos" />
+    </label>
+
+    <label>Veces al bate:
+        <input type="number" id="jugadoresForm_inVeces" />
+    </label>
+
+    <label hidden id="jugadoresForm_divInMAnual">Anualidad (en $):
+            <input type="number" id="jugadoresForm_inMAnual"></input>
+        </label>
+        <label hidden id="jugadoresForm_divInMensualidad">Mensualidad:
+            <input type="number" id="jugadoresForm_inMensualidad"></input>
+        </label>
+        <div>
+            <button id="jugadoresForm_btAceptarImportado" hidden>Aceptar</button>
+            <button id="jugadoresForm_btAceptarCriollos" hidden>Aceptar</button>
+            <button id="jugadoresForm_btCancelar">Cancelar</button>
+        </div>
+    </section>
+    
+    <section id="mainForm">
+        <h3>Jugadores procesados</h3>
+        <table>
+            <thead>
+                <th>Numero</th>
+                <th>Tipo</th>
+                <th>Bateos Exitosos</th>
+                <th>Veces</th>
+                <th>Mensualidad</th>
+                <th>Monto Anual</th>
+                <th>Average</th>
+                <th>Bonificacion</th>
+                <th>Monto Mensual</th>
+            </thead>
+            <tbody id="mainForm_dataJugadores"></tbody>
+        </table>
+        <div class="divBotones">
+            <button id="mainForm_btAgregarImportado">+Jugador Importado</button>
+            <button id="mainForm_btAgregarCriollo">+Jugador Criollo</button>
+        </div>
+        <h3>Info de los JUGADORES</h3>
+        <div class="divSalida">
+            <label>Total pagado mensual: $
+                <span id="mainForm_lblTotalPagado"></span>
+            </label>
+            <label>Cantidad de Jugadores Importados:
+                <span id="mainForm_lblContImportados"></span>
+            </label>
+            <label>Promedio monto pagado por Importados: $
+                <span id="mainForm_lblPromedioMontoPagadoImportados"></span>
+            </label>
+            <label>Criollos con Bono Consistencia (+1000$): 
+                <span id="mainForm_lblBonoConsistencia"></span>
+            </label>
+        </div>
+    </section>
+    <script type="module">
+        import Cl_index from './dist/Cl_index.js';
+        new Cl_index();
+    </script>
+</body>
+</html>
